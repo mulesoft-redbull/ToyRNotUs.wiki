@@ -18,14 +18,13 @@ Cloudhub: https://anypoint.mulesoft.com
 ID: tanetgFeb2018
 
 
-======
-Maven
-======
+#### Maven
+--
 Home directory Location: /usr/local/Cellar/maven/3.5.2
 
-===================
-AnypointStudio.ini
-===================
+
+#### AnypointStudio.ini
+--
 -startup
 ../Eclipse/plugins/org.eclipse.equinox.launcher_1.3.100.v20150511-1540.jar
 -vm
