@@ -14,3 +14,18 @@ Jenkins :
 Database server : 
 Mule CloudHub dev:
 Mule CloudHub prod:
+
+
+======
+Maven
+======
+Home directory Location: /usr/local/Cellar/maven/3.5.2
+
+===================
+AnypointStudio.ini
+===================
+-startup
+../Eclipse/plugins/org.eclipse.equinox.launcher_1.3.100.v20150511-1540.jar
+-vm
+/Library/Java/JavaVirtualMachines/jdk1.8.0_151.jdk/Contents/Home/bin
+--launcher.library
