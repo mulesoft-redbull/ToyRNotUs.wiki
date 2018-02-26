@@ -7,3 +7,10 @@ Please set up your ssh so that you can enjoy contributing
 2.  press enter until it's done
 3.  pbcopy < ~/.ssh/id_rsa.pub
 4.  paste it into github setting ssh
+
+Our server landscape is
+
+Jenkins : 
+Database server : 
+Mule CloudHub dev:
+Mule CloudHub prod:
