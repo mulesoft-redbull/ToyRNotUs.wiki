@@ -18,6 +18,8 @@ Our server landscape is
 * ID: tanetgFeb2018
 * web dev: http://188.166.213.123:8081/web
 * web prod http://188.166.218.82:8081/web
+* api dev: http://188.166.213.123:8081/api
+* api prod http://188.166.218.82:8081/api
 
 
 #### Maven
