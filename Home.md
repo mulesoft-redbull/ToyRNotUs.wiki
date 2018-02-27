@@ -20,7 +20,8 @@ Our server landscape is
 * web prod http://188.166.218.82:8081/web
 * api dev: http://188.166.213.123:8081/api
 * api prod http://188.166.218.82:8081/api
-
+* db dev: 128.199.254.6    user: redbull password: P@ssw0rd (case sensitive)
+* db prd: 188.166.185.217  user: redbull password: P@ssw0rd (case sensitive)
 
 #### Maven
 --
@@ -34,3 +35,4 @@ Home directory Location: /usr/local/Cellar/maven/3.5.2
 -vm
 /Library/Java/JavaVirtualMachines/jdk1.8.0_151.jdk/Contents/Home/bin
 --launcher.library
+
