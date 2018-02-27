@@ -12,8 +12,8 @@ Our server landscape is
 
 Jenkins :  http://10.10.99.29:8080  admin admin
 Database server : 
-Mule CloudHub dev:
-Mule CloudHub prod:
+Mule dev: 188.166.213.123
+Mule prod: 188.166.218.82
 Cloudhub: https://anypoint.mulesoft.com 
 ID: tanetgFeb2018
 
