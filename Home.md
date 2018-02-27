@@ -10,7 +10,7 @@ Please set up your ssh so that you can enjoy contributing
 
 Our server landscape is
 
-Jenkins : 
+Jenkins :  http://10.10.99.29:8080  admin admin
 Database server : 
 Mule CloudHub dev:
 Mule CloudHub prod:
